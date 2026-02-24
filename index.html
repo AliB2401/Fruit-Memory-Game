@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruit Pattern Memory Game</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="intro-screen">
+        <h1>Remember the Pattern Game</h1>
+        <label for="player-name">Enter Your Name:</label>
+        <input type="text" id="player-name" required><br>
+        <label for="fav-color">Choose Your Favorite Color:</label>
+        <input type="color" id="fav-color"><br>
+        <div id="rules-container">
+            <h3><strong> Rules </strong></h3>
+            <p>1. When the game begins, you will get a pattern of fruits! Watch carefully and try to remember them.</p>
+            <p>2. When it's your turn, repeat the pattern by clicking the fruits in the same order.</p>
+            <p>3. Each correct round increases your score.</p>
+            <p>4. If you make a mistake, <strong>YOU LOSE!</strong>.</p>
+            <p>5. Try to reach the max score of 10 to WIN THE GAME!</p>
+            <P><strong>All The Best!</strong></P>
+        </div>
+        <button id="start-game">Start Game</button>
+    </div>
+
+    <div id="game-screen" class="hidden">
+        <h2 id="greeting"></h2>
+        <div id="fruit-container"></div>
+        <p id="instruction">Watch the sequence carefully!</p>
+        <button id="help-button">Help</button>
+        <div id="help-text" class="hidden">
+            <p>Watch and remember the pattern shown to you carefully. Once it finishes, it's your turn!. Repeat the pattern by clicking the fruits in the same order, Reach a score of 10 to WIN this game!</p>
+        </div>
+        <p id="score">Score: 0</p>
+    </div>
+
+    <div id="result-screen" class="hidden">
+        <h2 id="result-message"></h2>
+        <button id="play-again">Play Again</button>
+    </div>
+
+    <script src="js/script1.js"></script>
+</body>
+</html>
